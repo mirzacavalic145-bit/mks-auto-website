@@ -1,0 +1,1830 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-QTSTKD1E7K"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-QTSTKD1E7K');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="MKS Auto Sales - Quality Used & New Cars in Garland, TX. 27+ vehicles in stock. Financing, trade-ins, and repairs available.">
+  <title>MKS Auto Sales | Quality Cars in Garland, TX</title>
+  <link rel="canonical" href="https://mksautosales.com/">
+  <meta name="robots" content="index, follow">
+  <meta name="keywords" content="used cars Garland TX, auto sales Garland, car dealership Garland Texas, buy used car Garland, auto financing Garland TX, trade in car Dallas, used vehicles Dallas TX, MKS Auto Sales">
+  <meta name="geo.region" content="US-TX">
+  <meta name="geo.placename" content="Garland, Texas">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://mksautosales.com/">
+  <meta property="og:site_name" content="MKS Auto Sales">
+  <meta property="og:title" content="MKS Auto Sales | Quality Cars in Garland, TX">
+  <meta property="og:description" content="Quality used & new vehicles in Garland, TX. 27+ cars in stock. Financing for all credit types, trade-ins welcome, full-service repairs.">
+  <meta property="og:image" content="https://mksautosales.com/Logo/mks-autosales-logo.png">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="MKS Auto Sales | Quality Cars in Garland, TX">
+  <meta name="twitter:description" content="Quality used & new vehicles in Garland, TX. 27+ cars in stock. Financing for all credit types, trade-ins welcome.">
+  <meta name="twitter:image" content="https://mksautosales.com/Logo/mks-autosales-logo.png">
+  <link rel="icon" type="image/png" href="Logo/mks-autosales-logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --green: #22c55e;
+      --green-light: #4ade80;
+      --green-dark: #16a34a;
+      --black: #080808;
+      --dark: #111111;
+      --card: #181818;
+      --border: #262626;
+      --text: #ffffff;
+      --text-muted: #9ca3af;
+      --text-dim: #6b7280;
+      --font: 'Inter', sans-serif;
+      --radius: 12px;
+      --radius-lg: 18px;
+      --shadow: 0 4px 24px rgba(0,0,0,0.5);
+      --shadow-green: 0 4px 32px rgba(34,197,94,0.35);
+      --transition: 0.28s cubic-bezier(0.4, 0, 0.2, 1);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: var(--font);
+      background: var(--black);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; height: auto; display: block; }
+    a { text-decoration: none; color: inherit; }
+
+    ::-webkit-scrollbar { width: 5px; }
+    ::-webkit-scrollbar-track { background: var(--dark); }
+    ::-webkit-scrollbar-thumb { background: var(--green); border-radius: 3px; }
+    ::selection { background: var(--green); color: var(--black); }
+
+    /* ─── HEADER ─── */
+    #header {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 1000;
+      padding: 22px 0;
+      transition: var(--transition);
+    }
+
+    #header.scrolled {
+      background: rgba(8,8,8,0.96);
+      backdrop-filter: blur(24px);
+      -webkit-backdrop-filter: blur(24px);
+      padding: 12px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav-wrap {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 28px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+
+    .logo img { height: 48px; width: auto; }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      list-style: none;
+    }
+
+    .nav-links a {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--text-muted);
+      transition: color var(--transition);
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+    }
+
+    .nav-links a:hover { color: var(--green); }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .nav-phone {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-muted);
+      transition: color var(--transition);
+      letter-spacing: 0.3px;
+    }
+
+    .nav-phone i { color: var(--green); font-size: 12px; }
+    .nav-phone:hover { color: var(--green); }
+
+    .btn-primary {
+      background: var(--green);
+      color: var(--black);
+      padding: 10px 22px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      border: none;
+      cursor: pointer;
+      font-family: var(--font);
+      transition: var(--transition);
+      display: inline-block;
+    }
+
+    .btn-primary:hover {
+      background: var(--green-light);
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-green);
+    }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--green);
+      padding: 10px 22px;
+      border-radius: 8px;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      border: 1.5px solid var(--green);
+      cursor: pointer;
+      font-family: var(--font);
+      transition: var(--transition);
+      display: inline-block;
+    }
+
+    .btn-outline:hover {
+      background: var(--green);
+      color: var(--black);
+    }
+
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      background: none;
+      border: none;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--text);
+      border-radius: 2px;
+      transition: var(--transition);
+    }
+
+    .hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+    .hamburger.active span:nth-child(2) { opacity: 0; transform: translateX(-8px); }
+    .hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(8,8,8,0.98);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 28px;
+    }
+
+    .mobile-nav.open { display: flex; }
+
+    .mobile-nav a {
+      font-size: 26px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--text-muted);
+      transition: color var(--transition);
+    }
+
+    .mobile-nav a:hover { color: var(--green); }
+
+    /* ─── HERO ─── */
+    #hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background: radial-gradient(ellipse at 70% 50%, #0a1f0a 0%, var(--black) 60%);
+    }
+
+    .hero-grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(34,197,94,0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(34,197,94,0.04) 1px, transparent 1px);
+      background-size: 56px 56px;
+    }
+
+    .hero-glow-1 {
+      position: absolute;
+      top: 15%;
+      right: 8%;
+      width: 700px;
+      height: 700px;
+      background: radial-gradient(circle, rgba(34,197,94,0.1) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero-glow-2 {
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 500px;
+      height: 500px;
+      background: radial-gradient(circle, rgba(34,197,94,0.05) 0%, transparent 65%);
+      pointer-events: none;
+    }
+
+    .hero-wrap {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 130px 28px 80px;
+      position: relative;
+      z-index: 1;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 64px;
+      align-items: center;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(34,197,94,0.08);
+      border: 1px solid rgba(34,197,94,0.25);
+      padding: 6px 16px;
+      border-radius: 100px;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 22px;
+    }
+
+    .hero-badge .dot {
+      width: 6px;
+      height: 6px;
+      background: var(--green);
+      border-radius: 50%;
+      animation: pulse 2s ease infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.85); }
+    }
+
+    .hero-title {
+      font-size: clamp(44px, 5.5vw, 78px);
+      font-weight: 900;
+      line-height: 1.02;
+      letter-spacing: -2.5px;
+      margin-bottom: 22px;
+    }
+
+    .hero-title .accent { color: var(--green); }
+
+    .hero-sub {
+      font-size: 17px;
+      color: var(--text-muted);
+      line-height: 1.75;
+      margin-bottom: 38px;
+      max-width: 520px;
+    }
+
+    .hero-btns {
+      display: flex;
+      gap: 14px;
+      flex-wrap: wrap;
+      margin-bottom: 48px;
+    }
+
+    .hero-btns .btn-primary,
+    .hero-btns .btn-outline {
+      padding: 14px 30px;
+      font-size: 14px;
+    }
+
+    .hero-search-box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 22px;
+    }
+
+    .hero-search-box label {
+      display: block;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--text-dim);
+      margin-bottom: 14px;
+    }
+
+    .search-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr 1fr auto;
+      gap: 10px;
+    }
+
+    .search-sel {
+      background: var(--dark);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 11px 14px;
+      color: var(--text);
+      font-family: var(--font);
+      font-size: 13px;
+      outline: none;
+      cursor: pointer;
+      transition: border-color var(--transition);
+      -webkit-appearance: none;
+      appearance: none;
+    }
+
+    .search-sel:focus { border-color: var(--green); }
+
+    .search-sel option { background: var(--dark); }
+
+    .search-go {
+      background: var(--green);
+      border: none;
+      border-radius: 8px;
+      padding: 11px 18px;
+      color: var(--black);
+      font-size: 14px;
+      cursor: pointer;
+      transition: var(--transition);
+    }
+
+    .search-go:hover { background: var(--green-light); }
+
+    /* Hero Right Visual */
+    .hero-visual {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .hero-vis-inner {
+      position: relative;
+      width: 100%;
+      max-width: 540px;
+    }
+
+    .hero-vis-glow {
+      width: 100%;
+      aspect-ratio: 1;
+      background: radial-gradient(circle, rgba(34,197,94,0.12) 0%, transparent 68%);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .hero-car-icon {
+      font-size: 180px;
+      color: rgba(34,197,94,0.15);
+      animation: float 7s ease-in-out infinite;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-18px); }
+    }
+
+    .hero-stat-cards {
+      position: absolute;
+      bottom: 24px;
+      left: 0; right: 0;
+      display: flex;
+      gap: 12px;
+      justify-content: center;
+    }
+
+    .hs-card {
+      background: rgba(24,24,24,0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 14px 20px;
+      text-align: center;
+      min-width: 80px;
+    }
+
+    .hs-num {
+      font-size: 26px;
+      font-weight: 900;
+      color: var(--green);
+      line-height: 1;
+      letter-spacing: -1px;
+    }
+
+    .hs-lbl {
+      font-size: 10px;
+      color: var(--text-muted);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 4px;
+    }
+
+    /* ─── TICKER ─── */
+    .ticker-wrap {
+      background: var(--green);
+      padding: 11px 0;
+      overflow: hidden;
+    }
+
+    .ticker-track {
+      display: flex;
+      gap: 56px;
+      animation: ticker 22s linear infinite;
+      white-space: nowrap;
+    }
+
+    .ticker-item {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #000;
+      flex-shrink: 0;
+    }
+
+    @keyframes ticker {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    /* ─── SHARED SECTION ─── */
+    section { padding: 96px 0; }
+
+    .container {
+      max-width: 1400px;
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    .sec-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2.5px;
+      color: var(--green);
+      margin-bottom: 10px;
+    }
+
+    .sec-label::before {
+      content: '';
+      display: block;
+      width: 22px;
+      height: 2px;
+      background: var(--green);
+      border-radius: 2px;
+    }
+
+    .sec-title {
+      font-size: clamp(30px, 3.8vw, 50px);
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      line-height: 1.08;
+      margin-bottom: 14px;
+    }
+
+    .sec-desc {
+      font-size: 16px;
+      color: var(--text-muted);
+      max-width: 580px;
+      line-height: 1.75;
+    }
+
+    .sec-head {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      margin-bottom: 56px;
+      gap: 24px;
+    }
+
+    /* ─── VEHICLE CARDS ─── */
+    .v-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+
+    .v-card:hover {
+      border-color: rgba(34,197,94,0.5);
+      transform: translateY(-6px);
+      box-shadow: 0 24px 64px rgba(34,197,94,0.12);
+    }
+
+    .v-img {
+      height: 210px;
+      background: linear-gradient(135deg, #141414, #0c1a0c);
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .v-img img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .v-card:hover .v-img img { transform: scale(1.06); }
+
+    .v-img-icon {
+      font-size: 72px;
+      color: rgba(34,197,94,0.18);
+    }
+
+    .v-badge {
+      position: absolute;
+      top: 12px; left: 12px;
+      padding: 4px 11px;
+      border-radius: 6px;
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .v-badge.hot { background: #ef4444; color: #fff; }
+    .v-badge.used { background: #3b82f6; color: #fff; }
+    .v-badge.new-car { background: var(--green); color: #000; }
+
+    .v-fav {
+      position: absolute;
+      top: 12px; right: 12px;
+      width: 34px; height: 34px;
+      background: rgba(8,8,8,0.65);
+      border-radius: 50%;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .v-fav:hover { background: #ef4444; }
+    .v-fav i { font-size: 13px; color: #fff; }
+
+    .v-body { padding: 18px 20px 20px; }
+
+    .v-ymm-top {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--green);
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      margin-bottom: 4px;
+    }
+
+    .v-model {
+      font-size: 19px;
+      font-weight: 800;
+      letter-spacing: -0.4px;
+      margin-bottom: 11px;
+      line-height: 1.2;
+    }
+
+    .v-model .trim {
+      font-weight: 500;
+      font-size: 13px;
+      color: var(--text-muted);
+    }
+
+    .v-specs {
+      display: flex;
+      gap: 14px;
+      margin-bottom: 16px;
+    }
+
+    .v-spec {
+      display: flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      color: var(--text-muted);
+    }
+
+    .v-spec i { color: var(--green); font-size: 10px; }
+
+    .v-foot {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 14px;
+      border-top: 1px solid var(--border);
+    }
+
+    .v-price {
+      font-size: 22px;
+      font-weight: 900;
+      color: var(--green);
+      letter-spacing: -0.5px;
+    }
+
+    .v-price small {
+      font-size: 12px;
+      color: var(--text-dim);
+      font-weight: 400;
+      letter-spacing: 0;
+    }
+
+    .v-inquire {
+      background: transparent;
+      border: 1.5px solid var(--border);
+      color: var(--text);
+      padding: 7px 15px;
+      border-radius: 7px;
+      font-size: 11px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+      font-family: var(--font);
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+    }
+
+    .v-inquire:hover {
+      border-color: var(--green);
+      color: var(--green);
+    }
+
+    /* ─── FEATURED ─── */
+    #featured { background: var(--dark); }
+
+    .featured-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+    }
+
+    /* ─── SERVICES ─── */
+    #services { background: var(--black); }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .svc-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 38px 30px;
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .svc-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: var(--green);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.35s ease;
+    }
+
+    .svc-card:hover::after { transform: scaleX(1); }
+    .svc-card:hover { border-color: rgba(34,197,94,0.25); transform: translateY(-4px); }
+
+    .svc-icon {
+      width: 58px; height: 58px;
+      background: rgba(34,197,94,0.09);
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-bottom: 22px;
+      transition: var(--transition);
+    }
+
+    .svc-card:hover .svc-icon { background: var(--green); }
+
+    .svc-icon i {
+      font-size: 22px;
+      color: var(--green);
+      transition: color var(--transition);
+    }
+
+    .svc-card:hover .svc-icon i { color: #000; }
+
+    .svc-title {
+      font-size: 21px;
+      font-weight: 800;
+      margin-bottom: 11px;
+      letter-spacing: -0.4px;
+    }
+
+    .svc-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+
+    /* ─── WHY US ─── */
+    #why-us { background: var(--dark); }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .why-features { display: grid; gap: 22px; margin-top: 36px; }
+
+    .why-feat {
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+    }
+
+    .why-feat-icon {
+      width: 46px; height: 46px;
+      background: rgba(34,197,94,0.09);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .why-feat-icon i { font-size: 17px; color: var(--green); }
+
+    .why-feat h4 { font-size: 16px; font-weight: 700; margin-bottom: 5px; }
+    .why-feat p { font-size: 13px; color: var(--text-muted); line-height: 1.65; }
+
+    .why-right { position: relative; }
+
+    .why-big {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 44px;
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    .why-big .big-n {
+      font-size: 80px;
+      font-weight: 900;
+      color: var(--green);
+      letter-spacing: -3px;
+      line-height: 1;
+    }
+
+    .why-big .big-l {
+      font-size: 17px;
+      color: var(--text-muted);
+      margin-top: 6px;
+    }
+
+    .why-minis {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+    }
+
+    .mini-s {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 22px;
+      text-align: center;
+    }
+
+    .mini-s .n { font-size: 32px; font-weight: 900; color: var(--green); letter-spacing: -1px; }
+    .mini-s .l { font-size: 11px; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1px; margin-top: 3px; }
+
+    /* ─── INVENTORY ─── */
+    #inventory { background: var(--black); }
+
+    .filter-row {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 38px;
+    }
+
+    .f-btn {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+      padding: 7px 18px;
+      border-radius: 100px;
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: var(--transition);
+      font-family: var(--font);
+      letter-spacing: 0.3px;
+    }
+
+    .f-btn:hover, .f-btn.active {
+      background: var(--green);
+      border-color: var(--green);
+      color: #000;
+    }
+
+    .inv-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .inv-cta {
+      text-align: center;
+      margin-top: 48px;
+      padding: 36px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+    }
+
+    .inv-cta p {
+      font-size: 15px;
+      color: var(--text-muted);
+      margin-bottom: 18px;
+    }
+
+    /* ─── TESTIMONIALS ─── */
+    #testimonials { background: var(--dark); }
+
+    .tes-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .tes-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 30px;
+      transition: var(--transition);
+    }
+
+    .tes-card:hover { border-color: rgba(34,197,94,0.3); }
+
+    .stars { display: flex; gap: 3px; margin-bottom: 14px; }
+    .stars i { color: #fbbf24; font-size: 13px; }
+
+    .tes-text {
+      font-size: 14px;
+      color: var(--text-muted);
+      line-height: 1.75;
+      margin-bottom: 22px;
+      font-style: italic;
+    }
+
+    .tes-auth { display: flex; align-items: center; gap: 12px; }
+
+    .tes-av {
+      width: 42px; height: 42px;
+      border-radius: 50%;
+      background: rgba(34,197,94,0.15);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 16px;
+      font-weight: 900;
+      color: var(--green);
+      flex-shrink: 0;
+    }
+
+    .tes-name { font-weight: 700; font-size: 14px; }
+    .tes-loc { font-size: 12px; color: var(--text-muted); }
+
+    /* ─── CTA BANNER ─── */
+    .cta-strip {
+      background: linear-gradient(135deg, #0b1c0b 0%, #122012 50%, #0b1c0b 100%);
+      border-top: 1px solid rgba(34,197,94,0.18);
+      border-bottom: 1px solid rgba(34,197,94,0.18);
+      padding: 76px 0;
+    }
+
+    .cta-inner {
+      max-width: 780px;
+      margin: 0 auto;
+      text-align: center;
+      padding: 0 28px;
+    }
+
+    .cta-inner h2 {
+      font-size: clamp(26px, 4vw, 48px);
+      font-weight: 900;
+      letter-spacing: -1.5px;
+      margin-bottom: 14px;
+    }
+
+    .cta-inner p { font-size: 16px; color: var(--text-muted); margin-bottom: 34px; }
+
+    .cta-btns {
+      display: flex;
+      gap: 14px;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+
+    .cta-btns .btn-primary,
+    .cta-btns .btn-outline { padding: 15px 38px; font-size: 14px; }
+
+    /* ─── CONTACT ─── */
+    #contact { background: var(--black); }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.1fr;
+      gap: 56px;
+      align-items: start;
+    }
+
+    .contact-items { display: flex; flex-direction: column; gap: 28px; }
+
+    .c-item { display: flex; gap: 16px; align-items: flex-start; }
+
+    .c-icon {
+      width: 46px; height: 46px;
+      background: rgba(34,197,94,0.09);
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .c-icon i { color: var(--green); font-size: 17px; }
+
+    .c-item h4 {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--text-dim);
+      margin-bottom: 5px;
+    }
+
+    .c-item a, .c-item p {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--text);
+      transition: color var(--transition);
+      line-height: 1.5;
+    }
+
+    .c-item a:hover { color: var(--green); }
+
+    .hours-tbl { display: grid; gap: 7px; margin-top: 6px; }
+
+    .h-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 13px;
+      color: var(--text-muted);
+      gap: 16px;
+    }
+
+    .h-row .day { font-weight: 600; color: var(--text); }
+
+    .map-box {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      border: 1px solid var(--border);
+      height: 460px;
+    }
+
+    .map-box iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+      display: block;
+    }
+
+    /* ─── FOOTER ─── */
+    footer {
+      background: var(--dark);
+      border-top: 1px solid var(--border);
+      padding: 60px 0 28px;
+    }
+
+    .footer-top {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 44px;
+    }
+
+    .f-brand p {
+      font-size: 13px;
+      color: var(--text-muted);
+      line-height: 1.75;
+      margin-top: 14px;
+      max-width: 260px;
+    }
+
+    .socials { display: flex; gap: 10px; margin-top: 22px; }
+
+    .soc {
+      width: 38px; height: 38px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: var(--transition);
+    }
+
+    .soc:hover { background: var(--green); border-color: var(--green); }
+    .soc i { font-size: 13px; color: var(--text-muted); }
+    .soc:hover i { color: #000; }
+
+    .f-col h4 {
+      font-size: 12px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      margin-bottom: 18px;
+    }
+
+    .f-col ul { list-style: none; display: grid; gap: 9px; }
+
+    .f-col ul li a {
+      font-size: 13px;
+      color: var(--text-muted);
+      transition: color var(--transition);
+    }
+
+    .f-col ul li a:hover { color: var(--green); }
+
+    .footer-btm {
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .footer-btm p { font-size: 12px; color: var(--text-dim); }
+    .footer-btm span { color: var(--green); }
+
+    /* ─── BACK TO TOP ─── */
+    #btt {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      width: 46px; height: 46px;
+      background: var(--green);
+      border: none;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(16px);
+      transition: var(--transition);
+      z-index: 800;
+    }
+
+    #btt.show { opacity: 1; transform: translateY(0); }
+    #btt:hover { background: var(--green-light); }
+    #btt i { color: #000; font-size: 15px; }
+
+    /* ─── FADE ANIMATIONS ─── */
+    .fu {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.55s ease, transform 0.55s ease;
+    }
+
+    .fu.on { opacity: 1; transform: translateY(0); }
+
+    /* ─── RESPONSIVE ─── */
+    @media (max-width: 1200px) {
+      .featured-grid { grid-template-columns: repeat(2, 1fr); }
+      .footer-top { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 1024px) {
+      .hero-wrap { grid-template-columns: 1fr; }
+      .hero-visual { display: none; }
+      .hero-sub { margin-left: auto; margin-right: auto; }
+      .hero-btns { justify-content: center; }
+      .hero-wrap { text-align: center; }
+      .hero-badge { margin-left: auto; margin-right: auto; }
+      .search-row { grid-template-columns: 1fr 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      section { padding: 60px 0; }
+      .nav-links, .nav-right { display: none; }
+      .hamburger { display: flex; }
+      .services-grid { grid-template-columns: 1fr; }
+      .inv-grid { grid-template-columns: 1fr; }
+      .tes-grid { grid-template-columns: 1fr; }
+      .featured-grid { grid-template-columns: 1fr; }
+      .search-row { grid-template-columns: 1fr; }
+      .sec-head { flex-direction: column; align-items: flex-start; }
+      .footer-top { grid-template-columns: 1fr; gap: 28px; }
+      .footer-btm { flex-direction: column; text-align: center; }
+      .why-minis { grid-template-columns: 1fr 1fr; }
+      .map-box { height: 320px; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-btns, .cta-btns { flex-direction: column; align-items: center; }
+      .hero-btns a, .cta-btns a { width: 100%; text-align: center; }
+    }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoDealer",
+    "name": "MKS Auto Sales",
+    "url": "https://mksautosales.com",
+    "logo": "https://mksautosales.com/Logo/mks-autosales-logo.png",
+    "image": "https://mksautosales.com/Logo/mks-autosales-logo.png",
+    "telephone": "+14692500049",
+    "email": "mksauto@yahoo.com",
+    "description": "MKS Auto Sales offers quality used and new vehicles in Garland, TX. Financing available for all credit types, trade-ins welcome, and full-service auto repairs.",
+    "priceRange": "$$",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "2625 Forest Ln",
+      "addressLocality": "Garland",
+      "addressRegion": "TX",
+      "postalCode": "75042",
+      "addressCountry": "US"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 32.9126,
+      "longitude": -96.6389
+    },
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+        "opens": "09:00",
+        "closes": "19:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": "Saturday",
+        "opens": "09:00",
+        "closes": "18:00"
+      }
+    ],
+    "sameAs": [],
+    "currenciesAccepted": "USD",
+    "paymentAccepted": "Cash, Check, Financing",
+    "areaServed": ["Garland TX", "Dallas TX", "Mesquite TX", "Richardson TX", "Rowlett TX"]
+  }
+  </script>
+</head>
+<body>
+
+<!-- ═══ HEADER ═══ -->
+<header id="header">
+  <div class="nav-wrap">
+    <a href="#" class="logo">
+      <img src="Logo/mks-autosales-logo.png" alt="MKS Auto Sales">
+    </a>
+    <ul class="nav-links">
+      <li><a href="#featured">Featured</a></li>
+      <li><a href="#inventory">Inventory</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#why-us">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <a href="tel:4692500049" class="nav-phone">
+        <i class="fas fa-phone"></i>(469) 250-0049
+      </a>
+      <a href="#inventory" class="btn-primary">View Inventory</a>
+    </div>
+    <button class="hamburger" id="ham" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ═══ MOBILE NAV ═══ -->
+<nav class="mobile-nav" id="mobileNav">
+  <a href="#featured"  onclick="closeMob()">Featured</a>
+  <a href="#inventory" onclick="closeMob()">Inventory</a>
+  <a href="#services"  onclick="closeMob()">Services</a>
+  <a href="#why-us"    onclick="closeMob()">About</a>
+  <a href="#contact"   onclick="closeMob()">Contact</a>
+  <a href="tel:4692500049" class="btn-primary" style="padding:13px 32px;" onclick="closeMob()">
+    <i class="fas fa-phone" style="margin-right:7px;"></i>Call Now
+  </a>
+</nav>
+
+<!-- ═══ HERO ═══ -->
+<section id="hero">
+  <div class="hero-grid-bg"></div>
+  <div class="hero-glow-1"></div>
+  <div class="hero-glow-2"></div>
+  <div class="hero-wrap">
+    <div>
+      <div class="hero-badge">
+        <div class="dot"></div>
+        Garland's Premier Auto Dealer
+      </div>
+      <h1 class="hero-title">
+        Find Your<br>
+        <span class="accent">Perfect Drive</span><br>
+        Today
+      </h1>
+      <p class="hero-sub">
+        Quality used and new vehicles at unbeatable prices. Financing, trade-ins, and full-service repairs — all in one place in Garland, TX.
+      </p>
+      <div class="hero-btns">
+        <a href="#inventory" class="btn-primary">Browse Inventory</a>
+        <a href="#contact" class="btn-outline">Get Directions</a>
+      </div>
+      <div class="hero-search-box fu">
+        <label>Quick Search</label>
+        <div class="search-row">
+          <select class="search-sel" id="sMake">
+            <option value="">Any Make</option>
+            <option>Toyota</option><option>Ford</option><option>Chevrolet</option>
+            <option>Honda</option><option>BMW</option><option>Mercedes-Benz</option>
+            <option>Nissan</option><option>Hyundai</option><option>Dodge</option>
+            <option>GMC</option><option>Jeep</option><option>Audi</option>
+          </select>
+          <select class="search-sel" id="sType">
+            <option value="">Any Type</option>
+            <option>Sedan</option><option>SUV</option>
+            <option>Truck</option><option>Coupe</option><option>Van</option>
+          </select>
+          <select class="search-sel" id="sPrice">
+            <option value="">Any Price</option>
+            <option value="10000">Under $10,000</option>
+            <option value="20000">Under $20,000</option>
+            <option value="35000">Under $35,000</option>
+            <option value="50000">Under $50,000</option>
+            <option value="99999">$50,000+</option>
+          </select>
+          <button class="search-go" onclick="doSearch()" title="Search">
+            <i class="fas fa-search"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-vis-inner">
+        <div class="hero-vis-glow">
+          <i class="fas fa-car hero-car-icon"></i>
+        </div>
+        <div class="hero-stat-cards">
+          <div class="hs-card">
+            <div class="hs-num">27</div>
+            <div class="hs-lbl">In Stock</div>
+          </div>
+          <div class="hs-card">
+            <div class="hs-num">5★</div>
+            <div class="hs-lbl">Rated</div>
+          </div>
+          <div class="hs-card">
+            <div class="hs-num">100%</div>
+            <div class="hs-lbl">Financing</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TICKER ═══ -->
+<div class="ticker-wrap">
+  <div class="ticker-track">
+    <span class="ticker-item"><i class="fas fa-check-circle"></i>27 Vehicles In Stock</span>
+    <span class="ticker-item"><i class="fas fa-dollar-sign"></i>Financing Available</span>
+    <span class="ticker-item"><i class="fas fa-right-left"></i>Trade-Ins Welcome</span>
+    <span class="ticker-item"><i class="fas fa-screwdriver-wrench"></i>Full Service Repairs</span>
+    <span class="ticker-item"><i class="fas fa-map-marker-alt"></i>Garland, TX 75042</span>
+    <span class="ticker-item"><i class="fas fa-phone"></i>(469) 250-0049</span>
+    <span class="ticker-item"><i class="fas fa-star"></i>Top Rated Dealership</span>
+    <!-- duplicate for seamless loop -->
+    <span class="ticker-item"><i class="fas fa-check-circle"></i>27 Vehicles In Stock</span>
+    <span class="ticker-item"><i class="fas fa-dollar-sign"></i>Financing Available</span>
+    <span class="ticker-item"><i class="fas fa-right-left"></i>Trade-Ins Welcome</span>
+    <span class="ticker-item"><i class="fas fa-screwdriver-wrench"></i>Full Service Repairs</span>
+    <span class="ticker-item"><i class="fas fa-map-marker-alt"></i>Garland, TX 75042</span>
+    <span class="ticker-item"><i class="fas fa-phone"></i>(469) 250-0049</span>
+    <span class="ticker-item"><i class="fas fa-star"></i>Top Rated Dealership</span>
+  </div>
+</div>
+
+<!-- ═══ FEATURED VEHICLES ═══ -->
+<section id="featured">
+  <div class="container">
+    <div class="sec-head fu">
+      <div>
+        <div class="sec-label">Hot Picks</div>
+        <h2 class="sec-title">Featured Vehicles</h2>
+        <p class="sec-desc">Hand-picked deals — inspected, priced right, and ready to drive off the lot today.</p>
+      </div>
+      <a href="#inventory" class="btn-outline">View All 27 →</a>
+    </div>
+    <div class="featured-grid" id="featuredGrid"></div>
+  </div>
+</section>
+
+<!-- ═══ SERVICES ═══ -->
+<section id="services">
+  <div class="container">
+    <div class="sec-head fu">
+      <div>
+        <div class="sec-label">What We Offer</div>
+        <h2 class="sec-title">Our Services</h2>
+        <p class="sec-desc">Everything you need under one roof — from finding the right car to keeping it running.</p>
+      </div>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card fu">
+        <div class="svc-icon"><i class="fas fa-hand-holding-dollar"></i></div>
+        <h3 class="svc-title">Auto Financing</h3>
+        <p class="svc-desc">We partner with multiple lenders to get you approved fast — regardless of credit history. Competitive rates, flexible terms, and same-day decisions. Drive home today.</p>
+      </div>
+      <div class="svc-card fu">
+        <div class="svc-icon"><i class="fas fa-right-left"></i></div>
+        <h3 class="svc-title">Trade-Ins</h3>
+        <p class="svc-desc">Get top dollar for your current vehicle. We offer fair market-value assessments and apply your trade directly toward your next purchase — no hassle, no games.</p>
+      </div>
+      <div class="svc-card fu">
+        <div class="svc-icon"><i class="fas fa-screwdriver-wrench"></i></div>
+        <h3 class="svc-title">Auto Repairs</h3>
+        <p class="svc-desc">Our skilled technicians handle everything from oil changes to major repairs. We keep your vehicle running at its best with honest quotes and quality work every time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ WHY US ═══ -->
+<section id="why-us">
+  <div class="container">
+    <div class="why-grid">
+      <div>
+        <div class="sec-label fu">Why MKS Auto Sales</div>
+        <h2 class="sec-title fu">Driven by Trust,<br>Built on Value</h2>
+        <p class="sec-desc fu">Serving the Garland community with honest deals, quality vehicles, and service you can count on — every single time.</p>
+        <div class="why-features">
+          <div class="why-feat fu">
+            <div class="why-feat-icon"><i class="fas fa-shield-halved"></i></div>
+            <div>
+              <h4>Every Vehicle Inspected</h4>
+              <p>Multi-point inspection on every car before it hits our lot. No surprises, no hidden issues.</p>
+            </div>
+          </div>
+          <div class="why-feat fu">
+            <div class="why-feat-icon"><i class="fas fa-tag"></i></div>
+            <div>
+              <h4>Transparent Pricing</h4>
+              <p>Fair prices shown upfront. No haggling, no hidden fees, no dealer add-ons. What you see is what you pay.</p>
+            </div>
+          </div>
+          <div class="why-feat fu">
+            <div class="why-feat-icon"><i class="fas fa-bolt"></i></div>
+            <div>
+              <h4>Fast, Easy Process</h4>
+              <p>From test drive to keys in hand in hours. We respect your time and cut through the red tape.</p>
+            </div>
+          </div>
+          <div class="why-feat fu">
+            <div class="why-feat-icon"><i class="fas fa-comments"></i></div>
+            <div>
+              <h4>Bilingual Service</h4>
+              <p>Proudly serving our community in both English and Spanish. <em>Se habla español.</em></p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="why-right fu">
+        <div class="why-big">
+          <div class="big-n">27+</div>
+          <div class="big-l">Vehicles Ready to Drive</div>
+        </div>
+        <div class="why-minis">
+          <div class="mini-s">
+            <div class="n">100%</div>
+            <div class="l">Financing</div>
+          </div>
+          <div class="mini-s">
+            <div class="n">5★</div>
+            <div class="l">Reviews</div>
+          </div>
+          <div class="mini-s">
+            <div class="n">Fast</div>
+            <div class="l">Approvals</div>
+          </div>
+          <div class="mini-s">
+            <div class="n">TX</div>
+            <div class="l">Licensed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ INVENTORY ═══ -->
+<section id="inventory">
+  <div class="container">
+    <div class="sec-head fu">
+      <div>
+        <div class="sec-label">Browse All Vehicles</div>
+        <h2 class="sec-title">Our Inventory</h2>
+        <p class="sec-desc">27 quality vehicles available now. Filter by type or call us — new inventory arrives weekly.</p>
+      </div>
+    </div>
+    <div class="filter-row fu" id="filterRow">
+      <button class="f-btn active" data-f="all">All (27)</button>
+      <button class="f-btn" data-f="Sedan">Sedan</button>
+      <button class="f-btn" data-f="SUV">SUV</button>
+      <button class="f-btn" data-f="Truck">Truck</button>
+      <button class="f-btn" data-f="Coupe">Coupe</button>
+      <button class="f-btn" data-f="Van">Van</button>
+    </div>
+    <div class="inv-grid" id="invGrid"></div>
+    <div class="inv-cta fu">
+      <p>Don't see exactly what you're looking for? We get new arrivals weekly — give us a call.</p>
+      <a href="tel:4692500049" class="btn-primary" style="padding:13px 36px;font-size:14px;">
+        <i class="fas fa-phone" style="margin-right:8px;"></i>Call (469) 250-0049
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ TESTIMONIALS ═══ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="sec-head fu">
+      <div>
+        <div class="sec-label">Happy Customers</div>
+        <h2 class="sec-title">What People Say</h2>
+      </div>
+    </div>
+    <div class="tes-grid">
+      <div class="tes-card fu">
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="tes-text">"MKS helped me get financed when other dealers turned me away. Great people, great prices. Drove off the lot the same day!"</p>
+        <div class="tes-auth">
+          <div class="tes-av">M</div>
+          <div>
+            <div class="tes-name">Maria G.</div>
+            <div class="tes-loc">Garland, TX</div>
+          </div>
+        </div>
+      </div>
+      <div class="tes-card fu">
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="tes-text">"Bought my F-150 here. Fair price, zero pressure, and the trade-in value was better than CarMax. Will definitely be back."</p>
+        <div class="tes-auth">
+          <div class="tes-av">J</div>
+          <div>
+            <div class="tes-name">James T.</div>
+            <div class="tes-loc">Dallas, TX</div>
+          </div>
+        </div>
+      </div>
+      <div class="tes-card fu">
+        <div class="stars">
+          <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+        </div>
+        <p class="tes-text">"Brought my car in for repairs and they were honest about what actually needed fixing. Didn't upsell me at all. Refreshing experience."</p>
+        <div class="tes-auth">
+          <div class="tes-av">A</div>
+          <div>
+            <div class="tes-name">Ana R.</div>
+            <div class="tes-loc">Mesquite, TX</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ CTA STRIP ═══ -->
+<div class="cta-strip">
+  <div class="cta-inner fu">
+    <h2>Ready to Find Your Next Car?</h2>
+    <p>Visit us at 2625 Forest Ln, Garland TX — or call to check current inventory and schedule a test drive.</p>
+    <div class="cta-btns">
+      <a href="#inventory" class="btn-primary">Browse Inventory</a>
+      <a href="tel:4692500049" class="btn-outline">
+        <i class="fas fa-phone" style="margin-right:7px;"></i>(469) 250-0049
+      </a>
+    </div>
+  </div>
+</div>
+
+<!-- ═══ CONTACT ═══ -->
+<section id="contact">
+  <div class="container">
+    <div class="sec-head fu">
+      <div>
+        <div class="sec-label">Find Us</div>
+        <h2 class="sec-title">Get In Touch</h2>
+        <p class="sec-desc">Come visit us in Garland or reach out — we're always happy to help you find the right vehicle.</p>
+      </div>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-items">
+        <div class="c-item fu">
+          <div class="c-icon"><i class="fas fa-map-marker-alt"></i></div>
+          <div>
+            <h4>Address</h4>
+            <a href="https://maps.google.com/?q=2625+Forest+Ln,+Garland,+TX+75042" target="_blank" rel="noopener">
+              2625 Forest Ln<br>Garland, TX 75042
+            </a>
+          </div>
+        </div>
+        <div class="c-item fu">
+          <div class="c-icon"><i class="fas fa-phone"></i></div>
+          <div>
+            <h4>Phone</h4>
+            <a href="tel:4692500049">(469) 250-0049</a>
+          </div>
+        </div>
+        <div class="c-item fu">
+          <div class="c-icon"><i class="fas fa-envelope"></i></div>
+          <div>
+            <h4>Email</h4>
+            <a href="mailto:mksauto@yahoo.com">mksauto@yahoo.com</a>
+          </div>
+        </div>
+        <div class="c-item fu">
+          <div class="c-icon"><i class="fas fa-clock"></i></div>
+          <div>
+            <h4>Business Hours</h4>
+            <div class="hours-tbl">
+              <div class="h-row"><span class="day">Mon – Fri</span><span>9:00 AM – 7:00 PM</span></div>
+              <div class="h-row"><span class="day">Saturday</span><span>9:00 AM – 6:00 PM</span></div>
+              <div class="h-row"><span class="day">Sunday</span><span>By Appointment</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="map-box fu">
+        <iframe
+          src="https://maps.google.com/maps?q=2625+Forest+Ln,+Garland,+TX+75042&output=embed"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          title="MKS Auto Sales - 2625 Forest Ln, Garland TX">
+        </iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ FOOTER ═══ -->
+<footer>
+  <div class="container">
+    <div class="footer-top">
+      <div class="f-brand">
+        <img src="Logo/mks-autosales-logo.png" alt="MKS Auto Sales" style="height:42px;">
+        <p>Quality used and new vehicles in Garland, TX. Financing, trade-ins, and full-service repairs — all under one roof. Your trusted local dealer.</p>
+        <div class="socials">
+          <a href="#" class="soc" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="soc" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+          <a href="#" class="soc" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+          <a href="#" class="soc" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        </div>
+      </div>
+      <div class="f-col">
+        <h4>Inventory</h4>
+        <ul>
+          <li><a href="#inventory">All Vehicles</a></li>
+          <li><a href="#inventory">Sedans</a></li>
+          <li><a href="#inventory">SUVs</a></li>
+          <li><a href="#inventory">Trucks</a></li>
+          <li><a href="#inventory">Under $15K</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Auto Financing</a></li>
+          <li><a href="#services">Trade-In Value</a></li>
+          <li><a href="#services">Auto Repairs</a></li>
+          <li><a href="#contact">Schedule Service</a></li>
+        </ul>
+      </div>
+      <div class="f-col">
+        <h4>Contact</h4>
+        <ul>
+          <li><a href="tel:4692500049">(469) 250-0049</a></li>
+          <li><a href="mailto:mksauto@yahoo.com">mksauto@yahoo.com</a></li>
+          <li><a href="https://maps.google.com/?q=2625+Forest+Ln,+Garland,+TX+75042" target="_blank" rel="noopener">2625 Forest Ln, Garland TX</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-btm">
+      <p>© 2025 <span>MKS Auto Sales</span>. All rights reserved. | Garland, TX Licensed Dealer</p>
+      <p>Designed for <span>MKS Auto Sales</span></p>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══ BACK TO TOP ═══ -->
+<button id="btt" aria-label="Back to top"><i class="fas fa-arrow-up"></i></button>
+
+<!-- ═══ SCRIPTS ═══ -->
+<script src="data.js"></script>
+<script>
+  // Vehicle data lives in data.js — edit that file to update inventory.
+  const VEHICLES = MKS_VEHICLES;
+  const FEATURED_IDS = MKS_FEATURED_IDS; // set in data.js
+
+  function fmtPrice(n) { return '$' + n.toLocaleString(); }
+  function fmtMiles(n) { return n.toLocaleString() + ' mi'; }
+
+  function badge(v) {
+    if (v.hot) return '<div class="v-badge hot">🔥 Hot Deal</div>';
+    return '<div class="v-badge used">Used</div>';
+  }
+
+  function card(v) {
+    const imgSrc  = v.images && v.images.length ? v.images[0] : (v.img || null);
+    const imgHtml = imgSrc
+      ? `<img src="${imgSrc}" alt="${v.year} ${v.make} ${v.model}" loading="lazy" onerror="this.style.display='none'">`
+      : `<i class="fas fa-car v-img-icon"></i>`;
+    return `<a href="car.html?id=${v.id}" class="v-card" data-type="${v.type}">
+      <div class="v-img">
+        ${imgHtml}
+        ${badge(v)}
+        <button class="v-fav" aria-label="Save"><i class="far fa-heart"></i></button>
+      </div>
+      <div class="v-body">
+        <div class="v-ymm-top">${v.year} · ${v.make}</div>
+        <div class="v-model">${v.model} <span class="trim">${v.trim}</span></div>
+        <div class="v-specs">
+          <div class="v-spec"><i class="fas fa-road"></i>${fmtMiles(v.miles)}</div>
+          <div class="v-spec"><i class="fas fa-car-side"></i>${v.type}</div>
+        </div>
+        <div class="v-foot">
+          <div class="v-price">${fmtPrice(v.price)}</div>
+          <button class="v-inquire" onclick="event.preventDefault();event.stopPropagation();window.location='tel:4692500049'">Inquire</button>
+        </div>
+      </div>
+    </a>`;
+  }
+
+  // Render featured
+  document.getElementById('featuredGrid').innerHTML =
+    FEATURED_IDS.map(id => card(VEHICLES.find(v => v.id === id))).join('');
+
+  // Render inventory
+  function renderInv(filter) {
+    const list = filter === 'all' ? VEHICLES : VEHICLES.filter(v => v.type === filter);
+    document.getElementById('invGrid').innerHTML = list.map(card).join('');
+  }
+  renderInv('all');
+
+  // Filter buttons
+  document.getElementById('filterRow').addEventListener('click', e => {
+    const btn = e.target.closest('.f-btn');
+    if (!btn) return;
+    document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+    btn.classList.add('active');
+    renderInv(btn.dataset.f);
+    reObserve();
+  });
+
+  // Quick search
+  function doSearch() {
+    const type = document.getElementById('sType').value;
+    document.getElementById('inventory').scrollIntoView({ behavior: 'smooth' });
+    setTimeout(() => {
+      if (type) {
+        document.querySelectorAll('.f-btn').forEach(b => b.classList.remove('active'));
+        const btn = document.querySelector(`.f-btn[data-f="${type}"]`);
+        if (btn) { btn.classList.add('active'); renderInv(type); }
+      }
+    }, 600);
+  }
+
+  // Sticky header
+  window.addEventListener('scroll', () => {
+    document.getElementById('header').classList.toggle('scrolled', scrollY > 40);
+    document.getElementById('btt').classList.toggle('show', scrollY > 500);
+  }, { passive: true });
+
+  // Back to top
+  document.getElementById('btt').addEventListener('click', () =>
+    window.scrollTo({ top: 0, behavior: 'smooth' })
+  );
+
+  // Hamburger
+  const ham = document.getElementById('ham');
+  const mob = document.getElementById('mobileNav');
+
+  ham.addEventListener('click', () => {
+    ham.classList.toggle('active');
+    mob.classList.toggle('open');
+    document.body.style.overflow = mob.classList.contains('open') ? 'hidden' : '';
+  });
+
+  function closeMob() {
+    ham.classList.remove('active');
+    mob.classList.remove('open');
+    document.body.style.overflow = '';
+  }
+
+  // Scroll animations
+  const io = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('on'); });
+  }, { threshold: 0.08 });
+
+  function reObserve() {
+    document.querySelectorAll('.fu').forEach(el => io.observe(el));
+  }
+  reObserve();
+
+  // Favourite heart toggle
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('.v-fav');
+    if (!btn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    const ico = btn.querySelector('i');
+    const active = ico.classList.contains('fas');
+    ico.classList.toggle('far', active);
+    ico.classList.toggle('fas', !active);
+    ico.style.color = active ? '' : '#ef4444';
+  });
+</script>
+</body>
+</html>

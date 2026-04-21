@@ -1,0 +1,10 @@
+# MKS Auto Vehicle URLs
+# Copy vehicle URLs from https://www.mksautosale.com/inventory/
+# One URL per line, lines starting with # are ignored
+
+# Example URLs (replace with actual ones from the website):
+# https://www.mksautosale.com/inventory/ford/thunderbird/ft-2005/
+# https://www.mksautosale.com/inventory/cadillac/ats/ca-2017/
+# https://www.mksautosale.com/inventory/bmw/6-series/bmw-2006/
+
+# Add your URLs below:
